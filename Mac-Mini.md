@@ -6,6 +6,6 @@ MAC MINI:
     - Click servos on/off button. Should head a click when this turns on
     - Click clear errors. 
     - Click Home. This calibrtes/homes the arms
-- Shimon is ready to play. Test this by pressing some keys in the max patch.
+- [[Shimon]] is ready to play. Test this by pressing some keys in the max patch.
 - If any strikers are on the marimba/dead, click Restart strikers in the patch.
 - ShimonLogicPlayDance: plays logic files, contains head movement stuff.
