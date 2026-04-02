@@ -2,7 +2,6 @@ This Wiki describes the procedures of setting up, operating, and troubleshooting
 
 ## Robots
 
-#### Shimon
+[[Shimon Overview]]
 
-
-#### Guitar-Bot
+[[Guitar-Bot Overview]]
