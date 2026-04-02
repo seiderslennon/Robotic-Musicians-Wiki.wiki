@@ -8,3 +8,4 @@ Shimon's movement consists of three systems:
 
 [[Powering Shimon]]  
 [[Shimon Setup]]
+[[Mac Mini]]
