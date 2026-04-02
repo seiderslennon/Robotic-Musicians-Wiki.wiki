@@ -7,5 +7,5 @@ Shimon's movement consists of three systems:
 **3. Strikers**
 
 [[Powering Shimon]]  
-[[Shimon Setup]]
+[[Shimon Setup]]  
 [[Mac Mini]]
