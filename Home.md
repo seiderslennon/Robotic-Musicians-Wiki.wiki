@@ -5,3 +5,5 @@ This Wiki describes the procedures of setting up, operating, and troubleshooting
 [[Shimon]]
 
 [[Guitar-Bot]]
+
+[[Shimi]]
