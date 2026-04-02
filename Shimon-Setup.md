@@ -1,3 +1,5 @@
+Ensure that all necessary parts of [[Shimon]] (except for head) are plugged in.
+
 TURN ON:
 1. Press green button for strikers (GREEN/RED thing). Should hear fan. Press reset button on openCR board.
 2. Sliders: powered by big black box. Flick blue to turn on sliders. Listen for clicks (one click right away and then a second click).
