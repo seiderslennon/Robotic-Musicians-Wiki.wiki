@@ -21,7 +21,7 @@ Ensure that all necessary parts of [[Shimon]] (except for head) are plugged in.
 3. Sliders: powered by big black box. Flick blue switch to turn on sliders. Listen for clicks (one click right away and then a second click).
 4. Head: to turn on, plug into wall. Lights should turn on in the back of the head assembly.
 
-### Once on:
+### Raspberry Pi:
 * Make sure that the Raspberry pi is plugged into monitor on left. 
 * Connect ethernet to Raspberry Pi -> computer. Shimon has a splitter if needed.
 * Head and arms(strikers+sliders) are two separate c++ files:
@@ -32,8 +32,16 @@ Ensure that all necessary parts of [[Shimon]] (except for head) are plugged in.
     - Cd Desktop/ShimonControllerHead/build
     - ./ShimonController
     - IF head was just turned on, this script will need to be run twice
-To home the arms:
-    - Slide each pair of arms to its respective side
-    - OSC command to home arms from computer
-## Shimon Performance
-[[Mac Mini]]
+
+### Mac Mini:
+- Username: CODMusic
+- Pw: Atlanta2025
+- Open MaxMSP. Open ShimonController1 patch.
+- To home arms: (messages should be showing up on raspberry pi terminal ./ShimonControllerArm)
+    - Click servos on/off button. Should head a click when this turns on
+    - Click clear errors. 
+    - Click Home. This calibrates/homes the arms
+- [[Shimon]] is ready to play. Test this by pressing some keys in the max patch.
+- If any strikers are on the marimba/dead, click Restart strikers in the patch.
+# Shimon Performance
+* ShimonLogicPlayDance: plays logic files, contains head movement stuff.
