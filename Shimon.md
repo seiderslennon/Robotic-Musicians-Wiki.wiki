@@ -17,11 +17,14 @@ Ensure that all necessary parts of [[Shimon]] (except for head) are plugged in.
 
 ### To turn on
 1. Press green button for strikers (thing with a bit green and big red button). You should hear a fan turn on.
-<img width="338" height="205" alt="Screenshot 2026-05-12 at 8 03 57 PM" src="https://github.com/user-attachments/assets/bdb7cb42-6fa8-4111-a52f-a758748b6d0a" />
+<img width="338" height="205" alt="greenred" src="https://github.com/user-attachments/assets/bdb7cb42-6fa8-4111-a52f-a758748b6d0a" />
+
 2. Press reset button on openCR board.
-<img width="695" height="521" alt="Screenshot 2026-05-12 at 8 05 37 PM" src="https://github.com/user-attachments/assets/704c346c-0048-423d-9723-590ec07c8212" />
+<img width="695" height="521" alt="openCR" src="https://github.com/user-attachments/assets/704c346c-0048-423d-9723-590ec07c8212" />
+
 3. Sliders: powered by big black box. Flick blue switch to turn on sliders. Listen for clicks (one click right away and then a second click).
-<img width="424" height="396" alt="Screenshot 2026-05-12 at 8 06 29 PM" src="https://github.com/user-attachments/assets/121dac0a-6b0e-45ba-b0c9-d90f31d3678d" />
+<img width="424" height="396" alt="sliderpsu" src="https://github.com/user-attachments/assets/121dac0a-6b0e-45ba-b0c9-d90f31d3678d" />
+
 4. Head: to turn on, plug into wall. Lights should turn on in the back of the head assembly.
 
 ### Raspberry Pi
