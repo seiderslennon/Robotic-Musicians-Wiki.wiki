@@ -14,7 +14,7 @@ Follow these steps carefully, in this specific order:
 <img width="729" height="482" alt="Screenshot 2026-05-12 at 8 30 56 PM" src="https://github.com/user-attachments/assets/79c09aa0-6968-4a3f-8264-60018e62c633" />
 
 3. Move sliders closer to left side of fret board
-4. *IMPORTANT* Make sure serial monitor not on yet
+4. ***IMPORTANT*** Make sure serial monitor is not on yet
 5. Turn on each of the power supplies behind the board. 24v -> pluckers + sliders, 12v -> pressers.
 6. In the Arduino IDE on the computer, open the serial monitor.
 
