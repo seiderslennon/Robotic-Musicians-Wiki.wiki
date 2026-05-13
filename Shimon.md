@@ -6,6 +6,9 @@ Shimon's movement consists of three systems:
 **2. Sliders**  
 **3. Strikers**
 
+## Powering Shimon
 [[Powering Shimon]]  
+## Shimon Setup
 [[Shimon Setup]]  
+## Shimon Performance
 [[Mac Mini]]
