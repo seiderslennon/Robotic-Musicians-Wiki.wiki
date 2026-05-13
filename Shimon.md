@@ -7,7 +7,11 @@ Shimon's movement consists of three systems:
 **3. Strikers**
 
 ## Powering Shimon
-[[Powering Shimon]]  
+* Each system has its own outlet. 
+* The sliders should be plugged into 220v on black power supply box.
+* Strikers power plugs into the wall. Optionally: striker power plugged into 110v on black box. AVOID doing this, if accidentally plugged into 220v this will break Shimon.
+* Head plugs into wall.
+
 ## Shimon Setup
 [[Shimon Setup]]  
 ## Shimon Performance
