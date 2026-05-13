@@ -16,15 +16,15 @@ Shimon's movement consists of three systems:
 Ensure that all necessary parts of [[Shimon]] (except for head) are plugged in.
 
 ### To turn on
-<img width="338" height="205" alt="greenred" src="https://github.com/user-attachments/assets/bdb7cb42-6fa8-4111-a52f-a758748b6d0a" />
+<img width="375" height="300" alt="greenred" src="https://github.com/user-attachments/assets/bdb7cb42-6fa8-4111-a52f-a758748b6d0a" />
 
-1. Press green button for strikers (thing with a bit green and big red button). You should hear a fan turn on.
+1. Press green button for strikers. You should hear a fan turn on.
 
-<img width="695" height="521" alt="openCR" src="https://github.com/user-attachments/assets/704c346c-0048-423d-9723-590ec07c8212" />
+<img width="400" height="300" alt="openCR" src="https://github.com/user-attachments/assets/704c346c-0048-423d-9723-590ec07c8212" />
 
 2. Press reset button on openCR board.
 
-<img width="424" height="396" alt="sliderpsu" src="https://github.com/user-attachments/assets/121dac0a-6b0e-45ba-b0c9-d90f31d3678d" />
+<img width="325" height="300" alt="sliderpsu" src="https://github.com/user-attachments/assets/121dac0a-6b0e-45ba-b0c9-d90f31d3678d" />
 
 3. Sliders: powered by big black box. Flick blue switch to turn on sliders. Listen for clicks (one click right away and then a second click).
 
@@ -35,12 +35,17 @@ Ensure that all necessary parts of [[Shimon]] (except for head) are plugged in.
 * Connect ethernet to Raspberry Pi -> computer. Shimon has a splitter if needed.
 * Head and arms(strikers+sliders) are two separate c++ files:
 1. Arm
-    - Cd Desktop/ShimonControllerArm/build
-    - ./ShimonController
+```bash
+cd Desktop/ShimonControllerArm/build
+./ShimonController
+```
+
 2. Head
-    - Cd Desktop/ShimonControllerHead/build
-    - ./ShimonController
-    - IF head was just turned on, this script will need to be run twice
+```bash
+Cd Desktop/ShimonControllerHead/build
+./ShimonController
+```
+- If head was just turned on, this script will need to be run twice
 
 ### Mac Mini
 - Username: CODMusic
