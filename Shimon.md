@@ -13,6 +13,30 @@ Shimon's movement consists of three systems:
 * Head plugs into wall.
 
 ## Shimon Setup
-[[Shimon Setup]]  
+Ensure that all necessary parts of [[Shimon]] (except for head) are plugged in.
+
+TURN ON:
+1. Press green button for strikers (thing with a bit green and big red button). You should hear a fan turn on.
+2. Press reset button on openCR board.
+3. Sliders: powered by big black box. Flick blue switch to turn on sliders. Listen for clicks (one click right away and then a second click).
+4. Head: to turn on, plug into wall. Lights should turn on in the back of the head assembly.
+
+Once on:
+
+
+* Make sure that the Raspberry pi is plugged into monitor on left. 
+* Connect ethernet to Raspberry Pi -> computer
+- Shimon has a splitter if needed
+* Head and arms(strikers+sliders) are two separate c++ files:
+- Arm
+    - Cd Desktop/ShimonControllerArm/build
+    - ./ShimonController
+- Head
+    - Cd Desktop/ShimonControllerHead/build
+    - ./ShimonController
+    - IF head was just turned on, this script will need to be run twice
+* Home the arms:
+    - A pair of arms pushed to each side
+    - OSC command to home arms from computer 
 ## Shimon Performance
 [[Mac Mini]]
