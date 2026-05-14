@@ -59,6 +59,17 @@ Cd Desktop/ShimonControllerHead/build
 - If any strikers are on the marimba/dead, click Restart strikers in the patch.
 
 # Shimon Demo
+1. On the Mac Mini:
+```bash
+cd Desktop/Shimon/ShimonDemo
+conda activate shimon
+python3 main.py
+```
+You can edit main.py to change whether to use audio or midi.
+
+2. Open the "Shimon's morning" Max patch. In the Patch, toggle on what you want to use. This demo uses a set of HMMs, and tries its best to match rhythm. It takes a phrase you play, modifies it a bit, and plays it back to you in the same rhythm. It tries to start and end the same. Works with single notes or chords.
+    - Press highest D key to initiate beat matching. Shimon's head will bob along to the beat.
+    - To allow Shimon to interrupt you, enable the lower right small toggle in patch. Then, go into main.py and set keyboard (line 81) = "from       Max 2”. Change notein near toggle in max patch to portable grand 1.
 
 # Interactions
 * ShimonLogicPlayDance: plays logic files, contains head movement stuff.
