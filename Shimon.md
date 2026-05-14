@@ -57,6 +57,6 @@ Cd Desktop/ShimonControllerHead/build
     - Click Home. This calibrates/homes the arms
 - [[Shimon]] is ready to play. Test this by pressing some keys in the max patch.
 - If any strikers are on the marimba/dead, click Restart strikers in the patch.
-# Shimon Performance
+# Interactions
 * ShimonLogicPlayDance: plays logic files, contains head movement stuff.
 * TODO: expand shimon performance descriptions
