@@ -59,3 +59,4 @@ Cd Desktop/ShimonControllerHead/build
 - If any strikers are on the marimba/dead, click Restart strikers in the patch.
 # Shimon Performance
 * ShimonLogicPlayDance: plays logic files, contains head movement stuff.
+* TODO: expand shimon performance descriptions
