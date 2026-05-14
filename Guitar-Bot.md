@@ -35,3 +35,6 @@ In case you need to reset the guitar bot:
 2. Put the openCR board in its box
 3. Loosen the clamps that hold the chassis to the desk. Guitar Bot is ready to move.
 4. With help, set Guitar Bot on the masonite board on its red cart.
+
+# Playing Guitar Bot
+TODO: description of python files and their functions, as well as the Guitar Bot DAW.
